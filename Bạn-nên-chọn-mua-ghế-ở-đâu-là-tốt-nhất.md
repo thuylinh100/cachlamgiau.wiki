@@ -3,7 +3,7 @@ Ghế Văn Minhlà thương hiệu được nhiều người biết đến với
 
 Sản phẩm ghế của Văn Minh có rất nhiều mẫu mã đa dạng, thiết kế tinh tế, linh hoạt khi di chuyển. Với nhiều màu sắc khác nhau, chúng luôn nhận được sự ưu tiên từ khác hàng. Ghế văn phòng được chúng tôi chú trọng từ chất lượng đến kiểu dáng sẽ tạo cho bạn cảm giác thoải mái nhất khi sử dụng. Đặc biệt, bạn sẽ không tìm được 1 sản phẩm nào chuyên nghiệp đến thế.<br/>
 
-![](http://farm1.staticflickr.com/580/22644531598_c40ab74050_m.jpg)
+<center>![](http://farm1.staticflickr.com/580/22644531598_c40ab74050_m.jpg)</center>
 <br/>
 **Văn Minhchuyên sản xuất và cung cấp ghế cho các doanh nghiệp lớn nhỏ với các sản phẩm sau:**<br/>
 ·Ghế lãnh đạo<br/>
