@@ -1,6 +1,6 @@
 Đúng nghĩa "LÀM GIÀU" nghĩa là bạn phải tạo ra được một HỆ THỐNG kiếm tiền liên tục và THỤ ĐỘNG từ Internet, vậy thì có lẽ, nên bỏ qua những lời chào mời kiếm tiền nhanh, Click quảng cáo... Bởi vì theo mình, nó chỉ làm tốn thời gian của bạn... "Không có bữa ăn nào hoàn toàn miễn phí", phải không bạn?...!<br />
 
-![](http://https://farm1.staticflickr.com/755/22998413292_2bfff6e17d_m.jpg)<br />
+![](http://farm1.staticflickr.com/755/22998413292_2bfff6e17d_m.jpg)<br />
 
 Theo mình, bạn cần có những kỹ năng sau nếu muốn làm giàu từ Internet:<br />
 
